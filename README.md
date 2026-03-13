@@ -58,7 +58,7 @@ How to Run
 
 Clone the repository
 
-bashgit clone https://github.com/YourName/binary-to-gray.git
+ git clone https://github.com/Adiugare/binary-to-gray.git
 
 Open Vivado → Open Project → select .xpr file
 Run Behavioral Simulation
