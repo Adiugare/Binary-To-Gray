@@ -1,1 +1,1 @@
-# Binary-to-Gray
+# Binary-To-Gray
